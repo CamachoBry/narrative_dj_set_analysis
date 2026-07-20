@@ -1,0 +1,23 @@
+set_id,group,dj,status,n_windows,duration_min,error,elapsed_sec,home_camelot
+A02,A,Chaos in the CBD,already_done,234,,,,
+A04,A,Tornado Wallace and Fantastic Man,already_done,379,,,,
+A05,A,Jex Opolis,already_done,172,,,,
+A06,A,Ryan Elliot,already_done,198,,,,
+A07,A,Shanti Celeste,already_done,117,,,,
+A08,A,Hunee,already_done,117,,,,
+A09,A,Jeremy Underground,already_done,117,,,,
+A10,A,Palms Trax,already_done,119,,,,
+A11,A,MCDE,success,94,47.0,,73.0,11.0
+A12,A,Laurent Garnier,success,110,55.0,,73.0,11.0
+A13,A,O.Bee,success,148,74.0,,122.0,2.0
+A14,A,Danny Tenaglia,success,139,69.5,,84.0,5.0
+B01,B,MAU P,already_done,249,,,,
+B02,B,Cloonee,already_done,247,,,,
+B03,B,Gordo,already_done,237,,,,
+B04,B,James Hype,already_done,240,,,,
+B05,B,FISHER,already_done,251,,,,
+B06,B,PAWSA,already_done,175,,,,
+B07,B,Michael Bibi,already_done,156,,,,
+B09,B,Max Dean B2B SOSA,already_done,223,,,,
+B10,B,Max Dean B2B Luke Dean,success,173,86.5,,143.0,10.0
+B11,B,Josh Baker,success,126,63.0,,102.0,4.0
